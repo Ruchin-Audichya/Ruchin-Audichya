@@ -18,8 +18,8 @@ I like software that opens instantly and stays out of the way. These days that m
 ### 🧰 Tools I reach for
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust,kotlin,ts,python,nextjs,react,nodejs,sqlite,aws,docker,linux,git&theme=dark" />
-  <img src="https://skillicons.dev/icons?i=rust,kotlin,ts,python,nextjs,react,nodejs,sqlite,aws,docker,linux,git&theme=light" alt="Rust, Kotlin, TypeScript, Python, Next.js, React, Node.js, SQLite, AWS, Docker, Linux, Git" height="40" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust%2Ckotlin%2Cts%2Cpython%2Cnextjs%2Creact%2Cnodejs%2Csqlite%2Caws%2Cdocker%2Clinux%2Cgit&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=rust%2Ckotlin%2Cts%2Cpython%2Cnextjs%2Creact%2Cnodejs%2Csqlite%2Caws%2Cdocker%2Clinux%2Cgit&theme=light" alt="Rust%2C Kotlin%2C TypeScript%2C Python%2C Next.js%2C React%2C Node.js%2C SQLite%2C AWS%2C Docker%2C Linux%2C Git" height="40" />
 </picture>
 
 ### ✉️ Elsewhere
