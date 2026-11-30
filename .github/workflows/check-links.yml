@@ -1,0 +1,30 @@
+name: Check links
+
+# Read-only: verifies every link in the README still resolves.
+# It never edits or commits anything, so the profile stays exactly as written.
+on:
+  push:
+    branches: [main]
+    paths: ["README.md", ".github/workflows/check-links.yml"]
+  schedule:
+    - cron: "0 3 1 * *" # monthly
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  links:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: lycheeverse/lychee-action@v2
+        with:
+          # LinkedIn and X refuse automated requests; mailto has nothing to fetch.
+          args: >-
+            --no-progress
+            --exclude-mail
+            --exclude 'linkedin\.com'
+            --exclude '(x|twitter)\.com'
+            README.md
+          fail: true

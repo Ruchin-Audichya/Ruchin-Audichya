@@ -1,93 +1,27 @@
-<div align="center">
-
-# Hey, I'm Ruchin 👋
-
-<a href="https://github.com/Ruchin-Audichya">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=700&color=10B981&center=true&vCenter=true&width=640&lines=I+build+products+people+actually+use.;Cloud+%C2%B7+Full-stack+%C2%B7+Telegram+bots;Currently+shipping+MediFast+%F0%9F%92%8A" alt="I build products people actually use. Cloud, full-stack, Telegram bots. Currently shipping MediFast." />
-</a>
-
-<p>
-  <a href="mailto:ruchinaudichya09@gmail.com"><img src="https://img.shields.io/badge/Email-ruchinaudichya09%40gmail.com-0ea5e9?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://x.com/Ruchin268"><img src="https://img.shields.io/badge/X-@Ruchin268-000000?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
-  <a href="https://www.instagram.com/ruchin_audichya/"><img src="https://img.shields.io/badge/Instagram-ruchin__audichya-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="https://discord.gg/ruchinaudichya"><img src="https://img.shields.io/badge/Discord-join-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord" /></a>
-</p>
-
-</div>
-
-### About me
-
-- 🎓 Computer Science (AWS specialization) at **JECRC University**, Jaipur
-- ☁️ I like the whole stack: **cloud, backend, and the UI people actually touch**
-- 🤖 Lately: **Telegram bots, Mini Apps and real-time systems**
-- 🎮 Off the keyboard: gaming and music production
-
-### ⭐ Featured: MediFast
-
-<table>
-<tr>
-<td width="58%">
-
-**Ask every chemist nearby. At once.**
-
-Send your medicine list on Telegram. Every participating pharmacy nearby taps what they have, and you watch the answers arrive live. Reserve, then pick up.
-
-- Telegram bot + Mini App for customers *and* pharmacists
-- Live, self-updating answers and a map
-- Exact medicine matching: `Pan 20` never becomes `Pan 40`
-- TypeScript · Node · SQLite · React, tested end to end
-
-<a href="https://github.com/Ruchin-Audichya/MediFastRX-Bot"><b>View the project →</b></a>
-
-</td>
-<td width="42%">
-<a href="https://github.com/Ruchin-Audichya/MediFastRX-Bot"><img src="https://raw.githubusercontent.com/Ruchin-Audichya/MediFastRX-Bot/main/docs/screenshots/board-phone.png" alt="MediFast live answer board" /></a>
-</td>
-</tr>
-</table>
-
-### 🛠️ Recently active
-
-<!--START:projects-->
-| Project | What it is | Built with | Updated |
-| --- | --- | --- | --- |
-| [**velo**](https://github.com/Ruchin-Audichya/velo) ⭐ 7 | Velo: WhatsApp, at home on Windows. A fast, native desktop client (unofficial). | Rust | yesterday |
-| [**portfolio**](https://github.com/Ruchin-Audichya/portfolio) | Source for ruchinaudichya.in: Next.js 14 portfolio with live, in-browser demos of Anvil… | TypeScript | 1 week ago |
-| [**MediAtlas**](https://github.com/Ruchin-Audichya/MediAtlas) | MediAtlas — The intelligence backbone powering MediFast with pharmacy networks, invento… | Python | 2 weeks ago |
-| [**Yatra-Sync**](https://github.com/Ruchin-Audichya/Yatra-Sync) ⭐ 1 | Shared-cab matching for commuters: groups riders going the same way and splits the fare… | TypeScript | 2 weeks ago |
-| [**anvil-usb**](https://github.com/Ruchin-Audichya/anvil-usb) ⭐ 1 | Forge bootable Windows & Linux USB drives with just your Android phone — no PC, no root… | Kotlin | 2 weeks ago |
-<!--END:projects-->
-
-### 🧰 Toolbox
-
-<p>
-  <img src="https://skillicons.dev/icons?i=ts,js,python,java,cpp,react,nodejs,express,vite,sqlite,firebase,aws,gcp,docker,git,github,vercel,figma&perline=9" alt="TypeScript, JavaScript, Python, Java, C++, React, Node.js, Express, Vite, SQLite, Firebase, AWS, Google Cloud, Docker, Git, GitHub, Vercel, Figma" />
-</p>
-
-### 📈 On GitHub
-
-<!--START:stats-->
-![Public repos](https://img.shields.io/badge/Public%20repos-15-0ea5e9?style=flat-square) ![Stars earned](https://img.shields.io/badge/Stars%20earned-13-f59e0b?style=flat-square) ![Followers](https://img.shields.io/badge/Followers-4-10b981?style=flat-square)
-<!--END:stats-->
-
-<p>
-  <img src="assets/languages.svg" alt="Most used languages" />
-</p>
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ruchin-Audichya/Ruchin-Audichya/output/snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/Ruchin-Audichya/Ruchin-Audichya/output/snake.svg" alt="Contribution graph being eaten by a snake" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
+  <img src="assets/header-light.svg" alt="Ruchin Audichya — native software, performance, full-stack, open source" width="100%" />
 </picture>
 
-### ⚡ Latest activity
+I like software that opens instantly and stays out of the way. These days that means native desktop apps in Rust, Android tools in Kotlin, and full-stack products built around small, real-world problems. Computer Science at JECRC University, Jaipur, with a specialisation in cloud on AWS.
 
-<!--START:activity-->
-- 🚀 Pushed to [velo](https://github.com/Ruchin-Audichya/velo) <sub>2 days ago</sub>
-- 📦 Released v1.3.1 of [velo](https://github.com/Ruchin-Audichya/velo) <sub>4 days ago</sub>
-- 📦 Released v1.3.0 of [velo](https://github.com/Ruchin-Audichya/velo) <sub>5 days ago</sub>
-- 🔀 Closed PR #2 in [velo](https://github.com/Ruchin-Audichya/velo) <sub>1 week ago</sub>
-- 🚀 Pushed to [winget-pkgs](https://github.com/Ruchin-Audichya/winget-pkgs) · `RuchinAudichya.Velo-1.0.0` <sub>1 week ago</sub>
-- 📦 Released v1.2.0 of [velo](https://github.com/Ruchin-Audichya/velo) <sub>1 week ago</sub>
-<!--END:activity-->
+### 🧭 Selected work
 
-<p align="right"><sub>This page refreshes itself every day.</sub></p>
+- 🪶 **[Velo](https://github.com/Ruchin-Audichya/velo)** — a native WhatsApp client for Windows, Linux and macOS, drawn on the GPU. <sub>`Rust` `GPUI`</sub>
+- ⚒️ **[Anvil](https://github.com/Ruchin-Audichya/anvil-usb)** — bootable Windows and Linux USB drives from an Android phone. No PC, no root. <sub>`Kotlin` `Compose`</sub>
+- 🚕 **[Yatra Sync](https://github.com/Ruchin-Audichya/Yatra-Sync)** — matches commuters heading the same way and splits the cab fare to the paisa. <sub>`Next.js` `SQLite`</sub>
+- 💊 **[MediFast](https://github.com/Ruchin-Audichya/MediFastRX-Bot)** — asks nearby pharmacies if they have your medicine; early, with [MediAtlas](https://github.com/Ruchin-Audichya/MediAtlas) as an experimental data layer. <sub>`TypeScript` `Python`</sub>
+- 🌐 **[ruchinaudichya.in](https://github.com/Ruchin-Audichya/portfolio)** — my site, with small live demos of the projects above. <sub>`Next.js`</sub>
+
+<sub>Also: [Find My Stipend](https://github.com/Ruchin-Audichya/StudentPilot), a team-built internship search across job boards.</sub>
+
+### 🧰 Tools I reach for
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust,kotlin,ts,python,nextjs,react,nodejs,sqlite,aws,docker,linux,git&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=rust,kotlin,ts,python,nextjs,react,nodejs,sqlite,aws,docker,linux,git&theme=light" alt="Rust, Kotlin, TypeScript, Python, Next.js, React, Node.js, SQLite, AWS, Docker, Linux, Git" height="40" />
+</picture>
+
+### ✉️ Elsewhere
+
+[Website](https://www.ruchinaudichya.in) · [LinkedIn](https://www.linkedin.com/in/ruchinaudi/) · [Email](mailto:ruchinaudichya09@gmail.com) · [X](https://x.com/itsRuchin)
